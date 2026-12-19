@@ -25,16 +25,15 @@ export const LunaPluginHeader = React.memo(({ name, version, loadError, author, 
 			<Typography variant="h6">
 				<LunaLink href={link}>{name}</LunaLink>
 				{aiGenerated && (
-					<Box
-						component="span"
-						sx={{
+					<span
+						style={{
 							display: "inline-flex",
 							alignItems: "center",
 							justifyContent: "center",
-							gap: 0.5,
-							paddingX: 0.5,
+							gap: "4px",
+							paddingInline: "4px",
 							border: "1px solid #D4AF37",
-							borderRadius: 1,
+							borderRadius: "4px",
 							color: "#D4AF37",
 							fontSize: "0.7rem",
 							lineHeight: 1.4,
@@ -56,7 +55,7 @@ export const LunaPluginHeader = React.memo(({ name, version, loadError, author, 
 							>
 							</Box>
 						</Tooltip>
-					</Box>
+					</span>
 				)}
 				{version && <Typography variant="caption" style={{ opacity: 0.7, marginLeft: 6 }} children={version} />}
 			</Typography>
